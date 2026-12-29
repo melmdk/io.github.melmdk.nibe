@@ -158,5 +158,8 @@
   },
   "2.0.2": {
     "en": "VVM and SMO controllers: heat capacity, hot water demand and hot water boost."
+  },
+  "2.0.3": {
+    "en": "VVM and SMO controllers: defrosting is shown as No, Active or Passive."
   }
 }
