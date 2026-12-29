@@ -152,5 +152,11 @@
     "no": "Stor oppdatering! Hver NIBE-modell har nå sin egen driver (F-serien, S-serien og SMO/VVM-styringer) med parametere tilpasset akkurat den modellen. Eksisterende enheter fungerer som før, men legg til varmepumpen på nytt for å få de nye funksjonene. Nytt: Peismodus for S-serien med ventilasjon, f.eks. S735: senker ventilasjonen en stund når du tenner i peisen, og gjenoppretter den etterpå (slå på under Avanserte innstillinger). Rettet: måltemperatur på F730/F750 endrer ikke lenger minste turtemperatur. Bedre estimering av effekt og energi. Ny Flow-utløser for varmepumpens status og Flow-kort for flere modeller.",
     "da": "Stor opdatering! Hver NIBE-model har nu sin egen driver (F-serien, S-serien og SMO/VVM-styringer) med parametre tilpasset netop den model. Eksisterende enheder virker som før, men tilføj din varmepumpe igen for at få de nye funktioner. Nyt: Pejsetilstand til S-serien med ventilation, f.eks. S735: skruer ned for ventilationen et stykke tid, når du tænder op i pejsen, og gendanner den bagefter (slå til under Avancerede indstillinger). Rettet: måltemperatur på F730/F750 ændrer ikke længere den laveste fremløbstemperatur. Bedre estimering af effekt og energi. Ny Flow-trigger for varmepumpens status og Flow-kort til flere modeller.",
     "nl": "Grote update! Elk NIBE-model heeft nu een eigen driver (F-serie, S-serie en SMO/VVM-regelaars) met parameters die bij dat model horen. Bestaande apparaten blijven werken, maar voeg je warmtepomp opnieuw toe voor de nieuwe functies. Nieuw: Haardmodus voor de S-serie met ventilatie, bijv. S735: zet de ventilatie een tijdje lager als je de houtkachel aansteekt en herstelt hem daarna (inschakelen onder Geavanceerde instellingen). Opgelost: streeftemperatuur op F730/F750 wijzigt niet langer de minimale aanvoertemperatuur. Betere schatting van vermogen en energie. Nieuwe Flow-trigger voor de status van de warmtepomp en Flow-kaarten voor meer modellen."
+  },
+  "2.0.1": {
+    "en": "VVM and SMO controllers: outdoor unit readings, operating hours, defrosting and the power reported by the heat pump."
+  },
+  "2.0.2": {
+    "en": "VVM and SMO controllers: heat capacity, hot water demand and hot water boost."
   }
 }

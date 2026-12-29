@@ -1,17 +1,17 @@
 {
-  "id": "com.nibe.myuplink",
-  "version": "2.0.0",
+  "id": "io.github.melmdk.nibe",
+  "version": "2.0.2",
   "compatibility": ">=12.2.0",
   "sdk": 3,
   "platforms": [
     "local"
   ],
   "name": {
-    "en": "Nibe heatpumps",
-    "sv": "Nibe värmepumpar",
-    "da": "Nibe varmepumper",
-    "no": "Nibe varmepumper",
-    "nl": "Nibe warmtepompen"
+    "en": "Nibe heatpumps (melmdk)",
+    "sv": "Nibe värmepumpar (melmdk)",
+    "da": "Nibe varmepumper (melmdk)",
+    "no": "Nibe varmepumper (melmdk)",
+    "nl": "Nibe warmtepompen (melmdk)"
   },
   "description": {
     "en": "Control your heatpump with Homey",
@@ -30,15 +30,8 @@
     "xlarge": "/assets/images/xlarge.png"
   },
   "author": {
-    "name": "Andreas Borgh",
-    "email": "borgh.andreas@gmail.com"
-  },
-  "contributing": {
-    "donate": {
-      "paypal": {
-        "username": "BorghAndreas"
-      }
-    }
+    "name": "Martin Lindberg Mogensen",
+    "email": "martin@melm.dk"
   },
   "tags": {
     "en": [
@@ -124,5 +117,15 @@
     ]
   },
   "brandColor": "#A81525",
-  "source": "https://github.com/Aborgh/homey-my-uplink"
+  "source": "https://github.com/melmdk/io.github.melmdk.nibe",
+  "contributors": {
+    "developers": [
+      {
+        "name": "Andreas Borgh"
+      },
+      {
+        "name": "Martin Lindberg Mogensen"
+      }
+    ]
+  }
 }

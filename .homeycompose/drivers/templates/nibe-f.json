@@ -39,7 +39,7 @@
         "no": "Intervall i minutter for henting av data",
         "nl": "Interval in minuten om data op te halen"
       },
-      "min": 5,
+      "min": 1,
       "value": 5
     },
     {

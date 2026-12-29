@@ -1,5 +1,5 @@
 {
-  "name": "com.nibe.myuplink",
+  "name": "io.github.melmdk.nibe",
   "version": "1.0.0",
   "main": "app.mjs",
   "scripts": {

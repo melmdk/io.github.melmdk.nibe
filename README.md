@@ -1,5 +1,9 @@
 # Nibe MyUplink Homey App ✨
 
+> **Unofficial fork** of [Nibe heatpumps](https://github.com/Aborgh/homey-my-uplink) by Andreas Borgh (GPL-3.0), changed by melmdk from 2026-12-29.
+> It adds outdoor unit readings, operating hours, defrosting and the heat pump's own power reading for VVM and SMO controllers.
+> Not made, supported or endorsed by NIBE or myUplink.
+
 Transform your home's climate control with the Nibe MyUplink integration for Homey. This app connects your Nibe heat pump system to Homey's smart home ecosystem, giving you complete control over your indoor climate while helping you maintain energy efficiency.
 
 ## Features 🌟
