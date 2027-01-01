@@ -161,5 +161,8 @@
   },
   "2.0.3": {
     "en": "VVM and SMO controllers: defrosting is shown as No, Active or Passive."
+  },
+  "2.0.4": {
+    "en": "Updated the myUplink login library"
   }
 }
